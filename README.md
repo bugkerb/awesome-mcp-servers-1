@@ -210,6 +210,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 🔍 <a name="search-web"></a>Search & Web
 
+- [edge-intel-mcp](https://github.com/bugkerb/edge-intel-mcp) - Zero-dependency MCP server exposing 8 Cloudflare Edge intelligence tools: Web-to-Markdown & tech-stack inspection, email deliverability & MX/SPF/DMARC auditing, and official RDAP WHOIS/IP/DNS lookups.
 > Web content access and automation capabilities. Enables searching, scraping, and processing web content in AI-friendly formats.
 
 - <img src="https://cdn.simpleicons.org/puppeteer/00D8A2" height="14"/> [Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) - Browser automation for web scraping and interaction
